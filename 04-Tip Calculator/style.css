@@ -1,0 +1,76 @@
+body {
+    background-color: #637AB9;
+    color: #31326F;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif, serif;
+    overflow: none;
+}
+
+.card {
+    background-color: #A8FBD3;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 560px;
+    border-radius: 10px;
+    box-shadow: 6px 6px 2px 1px #31326F;
+}
+
+.top {
+    background-color: #4FB7B3;
+    text-align: center;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px
+   
+}
+
+.bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+p {
+    font-size: 1.2rem;
+    margin: 20px auto 10px auto;
+}
+
+input {
+    height: 30px;
+}
+
+.select-wrapper {
+   height: 30px;
+   overflow-y: visible;
+}
+
+select {
+    width: 100%;
+    min-height: 30px;
+    font-size: 1rem;
+}
+
+.btn-cal {
+    background-color: #31326F;
+    color: #A8FBD3;
+    border-style: none;
+    border-radius: 3px;
+    display: block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+#total-tip {
+    width: 326px;
+    height: 100px;
+    background-color: white;
+    padding: 0 20px;
+    margin-top: 30px;
+    font-size: 1.2rem;
+    line-height: 6rem;
+}
